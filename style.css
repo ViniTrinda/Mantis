@@ -1,0 +1,148 @@
+:root{
+    --c1: #121414;
+    --c2: #2B3030;
+    --c3: #3E4540;
+    --c4: #D0D5D2;
+    --c5: #7A8080;
+    
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    z-index: 1;
+
+    color: var(--c5);
+}
+
+#tit{
+    font-family: serif;
+}
+
+
+
+body{
+    height: fit-content;
+    max-width: 100vw;
+    z-index: -2;
+    background-color: var(--c2);
+    overflow-x: hidden;
+}
+
+
+.top{
+    display: flex;
+    width: 100%;
+    height: 3vh;
+    background-color: var(--c3);
+    align-items: center;
+    justify-content: center;
+
+}
+.top > p{
+    font: 400;
+    font-size: 12px;
+    color: var(--c4);
+    letter-spacing: 3px;
+}
+
+.header{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 15vh;
+    background-color: var(--c1);
+    align-items: center;
+    justify-content: center;
+
+}
+.h-top{
+    height: 70%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap;
+    padding: 0px 7% 0px 7%;
+}
+#h-t-logo{
+    width: 10%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+#h-t-logo img{
+    max-width: 70%;
+}
+#h-t-icons{
+    width: 20%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 55px;
+    color: var(--c4);
+
+    
+}
+
+#h-t-icons > div{
+    display: flex;
+    gap: 3px;
+    font-size: 18px;
+}
+
+.h-bot{
+    height: 30%;
+    width: 100%;
+
+}
+
+.h-bot::before{
+    content: '';
+    position: absolute;
+    width: 100%;
+    background-color: var(--c4);
+    height: 1px;
+    opacity: 0.25;
+}
+
+.h-bot::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    background-color: var(--c4);
+    height: 1px;
+    opacity: 0.6;
+}
+
+.nav{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    font-size: 14px;
+    gap: 3%;
+    align-items: center;
+    justify-content: center;
+
+}
+#nav-p a{
+    color: var(--c4);
+    text-decoration: none;
+    padding: 5px;
+    font-size: 14px;
+    font-weight: 200;
+    font-family: sans-serif;
+    opacity: 0.9;
+    display: inline-block;
+    transform: scale(1);
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+#nav-p a:hover{
+    transform: scale(1.07);
+    opacity: 1;
+    cursor: pointer;
+}
