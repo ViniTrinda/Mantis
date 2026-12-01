@@ -232,6 +232,7 @@ body{
     width: 80%;
     height: 13%;
     color: var(--c3);
+    line-height: 1.75;
 }
 
 .e-l-exp{
@@ -240,12 +241,12 @@ body{
     align-items: center;
     width: 100%;
     height: 10%;
-
+    
 }
 
 .e-l-exp button{
-    height: 100%;
-    width: 40%;
+    height: 90%;
+    width: 45%;
     background-color: var(--c2);
     border: solid 1px #BEC9BB70;
     border-radius: 1px;
