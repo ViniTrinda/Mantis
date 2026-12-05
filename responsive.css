@@ -382,3 +382,32 @@
         padding: 0 12px;
     }
 }
+
+/* Garante que os links nunca fiquem azuis ou difíceis de ler */
+.nav-p a,
+.nav-p a:link,
+.nav-p a:visited,
+#nav-p a,
+#nav-p a:link,
+#nav-p a:visited {
+    color: var(--c5) !important;
+    text-decoration: none;
+}
+
+.e-l-exp a,
+.e-l-exp a:link,
+.e-l-exp a:visited,
+.cta-btn,
+.cta-btn:link,
+.cta-btn:visited {
+    color: var(--c5) !important;
+    text-decoration: none;
+}
+
+/* Garante que os títulos principais fiquem claros no fundo escuro */
+.display-title h1,
+#dest h1,
+.e-l-slogan h1,
+.ph-slogan h1 {
+    color: var(--c5) !important;
+}
