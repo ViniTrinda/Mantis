@@ -1,0 +1,371 @@
+/* =========================================================
+   RESPONSIVE.CSS — MANTIS STREETWEAR
+   ========================================================= */
+
+/* 1. Notebooks menores e Tablets em paisagem (até 1200px) */
+@media (max-width: 1650px) {
+    .e-left {
+        justify-content: space-evenly;
+    }
+    .e-l-slogan {
+        width: 100%;
+        font-size: 34px;
+    }
+    .e-l-exp button {
+        width: 66%;
+        padding: 14px 20px;
+        height: auto;
+    }
+
+}
+@media (max-width: 1200px) {
+    .e-left {
+        width: 48%;
+        padding: 3% 2%;
+    }
+
+    .e-l-slogan {
+        width: 100%;
+        font-size: 38px;
+        justify-content: flex-start;
+        padding-left: 0;
+    }
+
+    .e-l-desc {
+        width: 95%;
+        height: auto;
+    }
+
+    .e-l-exp button {
+        width: 65%;
+        padding: 14px 20px;
+        height: auto;
+    }
+
+    .e-right {
+        width: 40%;
+    }
+
+    .ph-slogan {
+        width: 65%;
+    }
+}
+
+/* 2. Tablets em retrato (até 900px) */
+@media (max-width: 900px) {
+    /* Top bar */
+    .top {
+        height: auto;
+        padding: 6px 12px;
+    }
+
+    /* Header */
+    .header {
+        height: auto;
+        min-height: 110px;
+    }
+
+    .h-top {
+        padding: 12px 5%;
+    }
+
+    #h-t-logo {
+        width: 120px;
+        justify-content: flex-start;
+    }
+
+    #h-t-logo img {
+        max-width: 85px;
+    }
+
+    #h-t-icons {
+        width: auto;
+        gap: 28px;
+    }
+
+    .h-bot {
+        height: auto;
+        padding: 8px 0;
+    }
+
+    .nav {
+        gap: 24px;
+    }
+
+    /* Hero / Entrance */
+    .entrance {
+        height: auto;
+        min-height: 70vh;
+        padding: 48px 6%;
+        gap: 32px;
+        background-image:
+            radial-gradient(
+                ellipse 100% 100% at 40% 20%,
+                rgba(11, 14, 11, 0) 40%,
+                rgba(11, 14, 11, 0.88) 85%,
+                var(--c1) 100%
+            ),
+            radial-gradient(
+                ellipse 80% 60% at 50% 65%,
+                rgba(40, 75, 40, 0.45) 0%,
+                rgba(40, 75, 40, 0.18) 50%,
+                rgba(11, 14, 11, 0) 80%
+            );
+    }
+
+    .e-left {
+        width: 55%;
+        height: auto;
+        gap: 18px;
+    }
+
+    .e-l-tt {
+        height: auto;
+    }
+
+    .e-l-slogan {
+        font-size: 32px;
+    }
+
+    .e-l-desc {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .e-l-exp {
+        height: auto;
+        margin-top: 6px;
+    }
+
+    .e-l-exp button {
+        width: auto;
+        min-width: 220px;
+        padding: 14px 24px;
+        gap: 12px;
+    }
+
+    .e-right {
+        width: 45%;
+        height: auto;
+    }
+
+    /* Filosofia (ph) */
+    .ph {
+        height: auto;
+        padding: 24px 0;
+    }
+
+    .ph-banner {
+        height: auto;
+        padding: 56px 8%;
+        gap: 18px;
+    }
+
+    .ph-title {
+        height: auto;
+    }
+
+    .ph-slogan {
+        width: 85%;
+        font-size: 28px;
+    }
+
+    .ph-desc {
+        text-align: center;
+    }
+
+    /* Footer / Bottom */
+    .bottom {
+        height: auto;
+        padding: 36px 5% 24px;
+        gap: 16px;
+    }
+
+    .b-logo {
+        height: auto;
+    }
+
+    .b-logo img {
+        max-width: 90px;
+    }
+
+    .b-dt {
+        height: auto;
+        gap: 8px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 750px) {
+
+    .e-left {
+        width: 55%;
+        height: auto;
+        gap: 18px;
+    }
+
+    .e-l-tt {
+        height: auto;
+    }
+
+    .e-l-slogan {
+        font-size: 26px;
+    }
+
+    .e-l-desc {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .e-l-exp {
+        height: auto;
+        margin-top: 6px;
+    }
+
+    .e-l-exp button {
+        width: auto;
+        min-width: 220px;
+        padding: 14px 24px;
+        gap: 12px;
+    }
+
+}
+/* 3. Celulares (até 600px) */
+@media (max-width: 600px) {
+    .top > p {
+        font-size: 10px;
+        letter-spacing: 0.2em;
+        text-align: center;
+    }
+
+    /* Header compacto */
+    .h-top {
+        padding: 10px 5%;
+    }
+
+    #h-t-logo {
+        width: 95px;
+    }
+
+    #h-t-logo img {
+        max-width: 75px;
+    }
+
+    #h-t-icons {
+        gap: 20px;
+    }
+
+    .nav {
+        gap: 10px;
+        flex-wrap: wrap;
+        padding: 0 10px;
+    }
+
+    #nav-p a {
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        padding: 4px 6px;
+    }
+
+    /* Empilha texto e imagem no Hero */
+    .entrance {
+        flex-direction: column;
+        padding: 36px 6% 48px;
+        gap: 32px;
+        text-align: center;
+        background-image:
+            radial-gradient(
+                ellipse 100% 100% at 50% 10%,
+                rgba(11, 14, 11, 0) 30%,
+                rgba(11, 14, 11, 0.88) 85%,
+                var(--c1) 100%
+            ),
+            radial-gradient(
+                ellipse 80% 50% at 50% 65%,
+                rgba(40, 75, 40, 0.45) 30%,
+                rgba(40, 75, 40, 0.18) 70%,
+                rgba(11, 14, 11, 0) 100%
+            );
+    }
+
+
+    .e-left {
+        width: 100%;
+        align-items: center;
+        padding: 0;
+        gap: 16px;
+    }
+
+    .e-l-tt {
+        justify-content: center;
+    }
+
+    #tit {
+        font-size: 10px;
+        letter-spacing: 0.22em;
+    }
+
+    .e-l-slogan {
+        justify-content: center;
+        text-align: center;
+        font-size: 26px;
+    }
+
+    .e-l-desc {
+        width: 100%;
+        font-size: 14px;
+    }
+
+    .e-l-exp {
+        justify-content: center;
+    }
+
+    .e-l-exp button {
+        width: 100%;
+        max-width: 280px;
+        padding: 14px 18px;
+    }
+
+    .e-l-exp button a {
+        font-size: 10px;
+        letter-spacing: 0.2em;
+    }
+
+    .e-right {
+        width: 85%;
+        max-width: 340px;
+    }
+
+    /* Filosofia no mobile */
+    .ph-banner {
+        padding: 44px 6%;
+        gap: 14px;
+    }
+
+    .ph-slogan {
+        width: 100%;
+        font-size: 22px;
+    }
+
+    .ph-desc p {
+        font-size: 13px;
+        letter-spacing: 0.08em;
+        line-height: 1.6;
+    }
+
+    /* Footer no mobile */
+    .b-logo img {
+        max-width: 75px;
+    }
+
+    #concept p {
+        font-size: 11px;
+        letter-spacing: 0.2em;
+    }
+
+    #b-desc p {
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        padding: 0 12px;
+    }
+}
