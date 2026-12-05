@@ -2,22 +2,26 @@
    RESPONSIVE.CSS — MANTIS STREETWEAR
    ========================================================= */
 
-/* 1. Notebooks menores e Tablets em paisagem (até 1200px) */
+/* 1. Telas até 1650px */
 @media (max-width: 1650px) {
     .e-left {
         justify-content: space-evenly;
     }
+
     .e-l-slogan {
         width: 100%;
         font-size: 34px;
     }
-    .e-l-exp button {
+
+    .e-l-exp button,
+    .cta-btn {
         width: 66%;
         padding: 14px 20px;
         height: auto;
     }
-
 }
+
+/* 2. Notebooks menores e Tablets em paisagem (até 1200px) */
 @media (max-width: 1200px) {
     .e-left {
         width: 48%;
@@ -36,7 +40,8 @@
         height: auto;
     }
 
-    .e-l-exp button {
+    .e-l-exp button,
+    .cta-btn {
         width: 65%;
         padding: 14px 20px;
         height: auto;
@@ -51,7 +56,7 @@
     }
 }
 
-/* 2. Tablets em retrato (até 900px) */
+/* 3. Tablets em retrato (até 900px) */
 @media (max-width: 900px) {
     /* Top bar */
     .top {
@@ -137,7 +142,8 @@
         margin-top: 6px;
     }
 
-    .e-l-exp button {
+    .e-l-exp button,
+    .cta-btn {
         width: auto;
         min-width: 220px;
         padding: 14px 24px;
@@ -196,8 +202,8 @@
     }
 }
 
+/* 4. Telas intermediárias (até 750px) */
 @media (max-width: 750px) {
-
     .e-left {
         width: 55%;
         height: auto;
@@ -222,17 +228,19 @@
         margin-top: 6px;
     }
 
-    .e-l-exp button {
+    .e-l-exp button,
+    .cta-btn {
         width: auto;
         min-width: 220px;
         padding: 14px 24px;
         gap: 12px;
     }
-
 }
-/* 3. Celulares (até 600px) */
+
+/* 5. Celulares (até 600px) */
 @media (max-width: 600px) {
-    .top > p {
+    .top > p,
+    .top-label {
         font-size: 10px;
         letter-spacing: 0.2em;
         text-align: center;
@@ -261,7 +269,8 @@
         padding: 0 10px;
     }
 
-    #nav-p a {
+    #nav-p a,
+    .nav-p a {
         font-size: 11px;
         letter-spacing: 0.08em;
         padding: 4px 6px;
@@ -288,7 +297,6 @@
             );
     }
 
-
     .e-left {
         width: 100%;
         align-items: center;
@@ -300,7 +308,8 @@
         justify-content: center;
     }
 
-    #tit {
+    #tit,
+    .eyebrow {
         font-size: 10px;
         letter-spacing: 0.22em;
     }
@@ -320,13 +329,15 @@
         justify-content: center;
     }
 
-    .e-l-exp button {
+    .e-l-exp button,
+    .cta-btn {
         width: 100%;
         max-width: 280px;
         padding: 14px 18px;
     }
 
-    .e-l-exp button a {
+    .e-l-exp button a,
+    .cta-btn span {
         font-size: 10px;
         letter-spacing: 0.2em;
     }
@@ -358,12 +369,14 @@
         max-width: 75px;
     }
 
-    #concept p {
+    #concept p,
+    .concept-copy {
         font-size: 11px;
         letter-spacing: 0.2em;
     }
 
-    #b-desc p {
+    #b-desc p,
+    .b-desc-copy {
         font-size: 10px;
         letter-spacing: 0.08em;
         padding: 0 12px;
