@@ -1,107 +1,104 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>𝔐𝔞𝔫𝔱𝔦𝔰</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" />
     <link rel="stylesheet" href="responsive.css">
 </head>
 <body>
     <header class="top">
-        <p id="tit"">MANTIS · ORIGINAL STREETWEAR</p>
+        <p class="top-label">MANTIS · ORIGINAL STREETWEAR</p>
     </header>
 
-    <div class="header">
-
+    <header class="header">
         <div class="h-top">
             <div id="h-t-logo">
-                <img src="src/logo.png" alt="">
+                <img src="src/logo.png" alt="Logo Mantis">
             </div>
 
             <div id="h-t-icons">
-
-                <i class="fa-brands fa-sistrix fa-rotate-90"></i>
-                <div>
-                    <i class="fa-brands fa-pagelines fa-rotate-by" style="--fa-rotate-angle: 300deg;"></i>
+                <i class="fa-brands fa-sistrix fa-rotate-90" aria-hidden="true"></i>
+                <div class="credits-box">
+                    <i class="fa-brands fa-pagelines fa-rotate-by" style="--fa-rotate-angle: 300deg;" aria-hidden="true"></i>
                     <p id="credits">0</p>
                 </div>
-                
             </div>
         </div>
 
-        <div class="h-bot">
-            <div class="nav">
-                <p id="nav-p"><a href="col" style="color: white;">COLEÇÕES</a></p>
-                <p id="nav-p"><a href="ovs" style="color: white;">OVERSIZED</a></p>
-                <p id="nav-p"><a href="ide" style="color: white;">IDENTIDADE</a></p>
-                <p id="nav-p"><a href="ctt" style="color: white;">CONTATO</a></p>
-            </div>
-        </div>
-    </div>
+        <nav class="h-bot" aria-label="Navegação principal">
+            <ul class="nav">
+                <li class="nav-p"><a href="#col">COLEÇÕES</a></li>
+                <li class="nav-p"><a href="#ide">IDENTIDADE</a></li>
+                <li class="nav-p"><a href="#ctt">CONTATO</a></li>
+            </ul>
+        </nav>
+    </header>
 
-    <div class="entrance">
-        <div class="e-left">
-            <div class="e-l-tt">
-                <p  id="tit">MANTIS — ESTAMPAS E IDENTIDADE</p>
-            </div>
-            <div class="e-l-slogan" id="dest">
-                <h1> FEITO PARA <span>TE</span> DESTACAR.</h1>
-            </div>
+    <main>
+        <section class="entrance">
+            <div class="e-left">
+                <div class="e-l-tt">
+                    <p class="eyebrow">MANTIS — ESTAMPAS E IDENTIDADE</p>
+                </div>
 
-            <div class="e-l-desc">
-                <p>Uma nova linguagem para o streetwear. Peças com presença, conceitos autorais e identidade sem concessões.</p>
-            </div>
-            <div class="e-l-exp">
-                <button><a href=".concepts">EXPLORAR CONCEITOS</a><i class="fa-solid fa-angle-right fa-xs"></i></button>
-            </div>
+                <div class="e-l-slogan display-title">
+                    <h1>FEITO PARA <span>TE</span> DESTACAR.</h1>
+                </div>
 
-        </div>
+                <div class="e-l-desc">
+                    <p>Uma nova linguagem para o streetwear. Peças com presença, conceitos autorais e identidade sem concessões.</p>
+                </div>
 
-        <div class="e-right">
-            <div class="e-r-img">
-                <img src="src/Captura de tela 2026-11-30 214605.png" alt="">
-            </div>
-        </div>
-    </div>
-
-    <div class="concepts">
-        
-    </div>
-
-    <div class="ph">
-        <div class="ph-banner">
-            <div  class="ph-title">
-                <p id="tit">Nossa filosofia</p>
+                <div class="e-l-exp">
+                    <a class="cta-btn" href="#concepts">
+                        <span>EXPLORAR CONCEITOS</span>
+                        <i class="fa-solid fa-angle-right fa-xs" aria-hidden="true"></i>
+                    </a>
+                </div>
             </div>
 
-            <div class="ph-slogan" id="dest">
-                <h1>IDENTIDADE NÃO SE COPIA. SE CONSTRÓI.</h1>
+            <div class="e-right">
+                <div class="e-r-img">
+                    <img src="src/Captura de tela 2026-11-30 214605.png" alt="Peça streetwear Mantis">
+                </div>
             </div>
+        </section>
 
-            <div class="ph-desc">
-                <p>Preto e verde. Forma e presença. Cada coleção conta sua própria história.</p>
+        <section id="concepts" class="concepts">
+        </section>
+
+        <section class="ph">
+            <div class="ph-banner">
+                <div class="ph-title">
+                    <p class="eyebrow">Nossa filosofia</p>
+                </div>
+
+                <div class="ph-slogan display-title">
+                    <h1>IDENTIDADE NÃO SE COPIA. SE CONSTRÓI.</h1>
+                </div>
+
+                <div class="ph-desc">
+                    <p>Preto e verde. Forma e presença. Cada coleção conta sua própria história.</p>
+                </div>
             </div>
-        </div>
+        </section>
+    </main>
 
-    </div>
-    <!-- ph = philosophy -->
-
-    <div class="bottom">
+    <footer class="bottom">
         <div class="b-logo">
-            <img src="src/logo.png" alt="">
+            <img src="src/logo.png" alt="Logo Mantis">
         </div>
         <div class="b-dt">
-            <div id="concept">
-                <p>MANTIS © 2026</p>
-            </div>
-            <div id="b-desc">
-                <p>Site de apresentação. Sem checkout ou pagamentos reais.</p>
-            </div>
+            <p class="concept-copy">MANTIS © 2026</p>
+            <p class="b-desc-copy">Site de apresentação. Sem checkout ou pagamentos reais.</p>
         </div>
-    </div>
-
+    </footer>
 
     <script src="functions.js"></script>
 </body>
