@@ -23,7 +23,6 @@
 
 html {
     scroll-behavior: smooth;
-    overflow-x: hidden;
 }
 
 body {
@@ -355,6 +354,11 @@ body {
     letter-spacing: 0.15em;
     opacity: 0.9;
 }
+
+/* Catalogo */
+
+
+
 
 /* Rodapé */
 .bottom {
