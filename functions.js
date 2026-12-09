@@ -51,14 +51,16 @@ function addProds(type, index){
                 <img src="${prod.src}" id="Pimg" alt="">
             </div>
             <div class="prod-info">
-                <div class="p-nome">
-                    <p id="pp-nome">${prod.nome}</p>
+                <div>
+                    <div class="p-nome">
+                        <p id="pp-nome">${prod.nome}</p>
+                    </div>
+                    <div class="p-val">
+                        <p id="pp-val">${prod.val}</p>
+                    </div>
                 </div>
-                <div class="p-desc">
-                    <p id="pp-desc">${prod.desc}</p>
-                </div>
-                <div class="p-val">
-                    <p id="pp-val">${prod.val}</p>
+                <div class="p-btn">
+                    <button id="p-btn">Ver Mais</button>
                 </div>
             </div>
         </div>`).join("");
