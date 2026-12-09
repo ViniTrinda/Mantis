@@ -36,16 +36,57 @@ var prods = [
 ];
 
 
-function addProds(type, index){
-    if (contadorProd[index] >= prods.length) return;
+function addProds(type, index, arrow){
+    if (arrow.classList.contains("is-removing")) return;
+
+    if (contadorProd[index] >= prods.length) {
+        const lastContainer = type.querySelector(".container-prod:last-of-type");
+        if (!lastContainer) return;
+
+        const style = window.getComputedStyle(lastContainer);
+        arrow.classList.add("is-removing");
+        lastContainer.style.overflow = "hidden";
+
+        const animation = lastContainer.animate([
+            {
+                height: style.height,
+                paddingTop: style.paddingTop,
+                paddingBottom: style.paddingBottom,
+                marginTop: style.marginTop,
+                marginBottom: style.marginBottom,
+                opacity: 1,
+                transform: "translateY(0)"
+            },
+            {
+                height: "0px",
+                paddingTop: "0px",
+                paddingBottom: "0px",
+                marginTop: "0px",
+                marginBottom: "0px",
+                opacity: 0,
+                transform: "translateY(-8px)"
+            }
+        ], {
+            duration: 300,
+            easing: "ease-in",
+            fill: "forwards"
+        });
+
+        animation.onfinish = () => {
+            contadorProd[index] -= Number(lastContainer.dataset.productCount);
+            lastContainer.remove();
+            arrow.classList.remove("is-reversed", "is-removing");
+        };
+        return;
+    }
 
     let last = contadorProd[index];
-    console.log(last)
 
     const container = document.createElement("div");
     container.setAttribute("class", "container-prod");
 
     const lote = prods.slice(last, last + 3);
+    container.dataset.productCount = lote.length;
 
     const html = lote.map((prod) => `
         <div class="card-prod">
@@ -67,26 +108,30 @@ function addProds(type, index){
             </div>
         </div>`).join("");
 
-        contadorProd[index] += 3;
+        contadorProd[index] += lote.length;
         container.insertAdjacentHTML("beforeend", html);
 
 
         type.append(container);
 
-}
+    if (contadorProd[index] >= prods.length) {
+        arrow.classList.add("is-reversed");
+    }
 
-addProds(over, 0);
-addProds(comp, 1);
+}
 
 const arrowO = document.querySelector(".c-arrow-over");
 const arrowC = document.querySelector(".c-arrow-comp");
 
+addProds(over, 0, arrowO);
+addProds(comp, 1, arrowC);
+
 arrowO.addEventListener('click', () =>{
-    addProds(over, 0);
+    addProds(over, 0, arrowO);
 });
 
 arrowC.addEventListener('click', () =>{
-    addProds(comp, 1);
+    addProds(comp, 1, arrowC);
 });
 
 window.addEventListener('scroll', () => {

@@ -357,6 +357,14 @@ body {
     cursor: pointer;
 }
 
+.c-arrow-over i, .c-arrow-comp i{
+    transition: transform 0.2s ease;
+}
+
+.c-arrow-over.is-reversed i, .c-arrow-comp.is-reversed i{
+    transform: rotate(180deg);
+}
+
 .c-arrow-over::after, .c-arrow-comp::after{
     content: '';
     position: absolute;
