@@ -34,7 +34,7 @@ body {
     overflow-x: hidden;
 }
 
-.eyebrow, #pp-nome {
+.eyebrow, #pp-nome, #c-tt {
     font-family: 'Inter', sans-serif;
     font-size: 11px;
     font-weight: 500;
@@ -308,24 +308,77 @@ body {
     align-items: center;
     justify-content: center;
     width: 100%;
-    border: solid 1px white;
-    gap: 100px;
 }
 
 #concepts{
     display: flex;
+    flex-direction: column;
     align-items: center;
-    justify-content: space-evenly;
     width: 100%;
+    position: relative;
+    margin-bottom: 50px;
+    padding: 30px 0;
 }
+#c-tt{
+    position: absolute;
+    top: 0;
+    left: 12%;
+    font-size: 14px;
+    padding-bottom: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 7.5%;
+}
+#c-tt::after{
+    content: '';
+    width: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    background-color: var(--c3);
+    height: 1px;
+
+}
+
+.c-arrow-over, .c-arrow-comp{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    bottom: 0;
+    width: 30%;
+    color: var(--c3);
+    transition: transform 0.2s ease, opacity 0.2s ease, color 0.2s ease;
+    font-size: 20px;
+    padding: 5px 0;
+}
+.c-arrow-over:hover, .c-arrow-comp:hover{
+    cursor: pointer;
+}
+
+.c-arrow-over::after, .c-arrow-comp::after{
+    content: '';
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    border: solid 1px var(--c3);
+    transition: opacity 0.2s ease;
+}
+.c-arrow-over:hover::after, .c-arrow-comp:hover::after{
+    opacity: 0.5;
+}
+
+
 .container-prod{
     display: flex;
     align-items: center;
     justify-content: space-evenly;
     gap: 3%;
-    border: solid 1px red;
     width: 80%;
-    padding: 15px;
+    position: relative;
+    padding: 15px 0;
 }
 
 .card-prod{
@@ -337,6 +390,32 @@ body {
     flex-direction: column;
     overflow: hidden;
     position: relative; 
+    animation: product-appear 0.55s cubic-bezier(0.2, 0.7, 0.3, 1) both;
+}
+
+.card-prod:nth-child(2){
+    animation-delay: 0.1s;
+}
+
+.card-prod:nth-child(3){
+    animation-delay: 0.2s;
+}
+
+@keyframes product-appear{
+    from{
+        opacity: 0;
+        transform: translateY(18px) scale(0.98);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+@media (prefers-reduced-motion: reduce){
+    .card-prod{
+        animation: none;
+    }
 }
 .card-prod::after{
     content: "";
@@ -377,7 +456,7 @@ body {
     left: 0;
     position: absolute;
     background-color: var(--c3);
-    opacity: 0.1;
+    opacity: 0.05;
     z-index: -1;
 }
 

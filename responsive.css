@@ -54,6 +54,25 @@
     .ph-slogan {
         width: 65%;
     }
+
+    .container-prod {
+        width: 88%;
+        gap: 2%;
+    }
+
+    .card-prod {
+        width: 30%;
+        height: 410px;
+    }
+
+    .prod-info {
+        padding: 0 14px;
+    }
+
+    .c-arrow-over,
+    .c-arrow-comp {
+        width: 45%;
+    }
 }
 
 /* 3. Tablets em retrato (até 900px) */
@@ -155,6 +174,41 @@
         height: auto;
     }
 
+    /* Collections / product cards */
+    .container-prod {
+        width: 92%;
+    }
+
+    .card-prod {
+        height: 360px;
+    }
+
+    .prod-dimg {
+        height: 80%;
+    }
+
+    .prod-info {
+        height: 20%;
+        padding: 0 10px;
+    }
+
+    #p-btn {
+        min-height: 36px;
+        padding: 9px 10px;
+        font-size: 10px;
+        letter-spacing: 0.12em;
+    }
+
+    #c-tt {
+        left: 8%;
+        width: auto;
+    }
+
+    .c-arrow-over,
+    .c-arrow-comp {
+        width: 50%;
+    }
+
     /* Filosofia (ph) */
     .ph {
         height: auto;
@@ -234,6 +288,24 @@
         min-width: 220px;
         padding: 14px 24px;
         gap: 12px;
+    }
+
+    .container-prod {
+        width: 94%;
+    }
+
+    .card-prod {
+        height: 320px;
+    }
+
+    .prod-info {
+        padding: 0 8px;
+    }
+
+    #p-btn {
+        padding: 8px;
+        font-size: 9px;
+        letter-spacing: 0.08em;
     }
 }
 
@@ -345,6 +417,40 @@
     .e-right {
         width: 85%;
         max-width: 340px;
+    }
+
+    /* Collections empilhadas em telas estreitas */
+    #c-tt {
+        left: 6%;
+        font-size: 12px;
+    }
+
+    .container-prod {
+        flex-direction: column;
+        align-items: center;
+        width: 88%;
+        gap: 16px;
+    }
+
+    .card-prod {
+        width: 100%;
+        max-width: 380px;
+        height: 430px;
+    }
+
+    .prod-dimg {
+        height: 82%;
+    }
+
+    .prod-info {
+        height: 18%;
+        padding: 0 14px;
+    }
+
+    .c-arrow-over,
+    .c-arrow-comp {
+        width: 88%;
+        min-height: 40px;
     }
 
     /* Filosofia no mobile */

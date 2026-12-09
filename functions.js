@@ -37,6 +37,8 @@ var prods = [
 
 
 function addProds(type, index){
+    if (contadorProd[index] >= prods.length) return;
+
     let last = contadorProd[index];
     console.log(last)
 
@@ -76,6 +78,16 @@ function addProds(type, index){
 addProds(over, 0);
 addProds(comp, 1);
 
+const arrowO = document.querySelector(".c-arrow-over");
+const arrowC = document.querySelector(".c-arrow-comp");
+
+arrowO.addEventListener('click', () =>{
+    addProds(over, 0);
+});
+
+arrowC.addEventListener('click', () =>{
+    addProds(comp, 1);
+});
 
 window.addEventListener('scroll', () => {
      updHeader(window.scrollY);
