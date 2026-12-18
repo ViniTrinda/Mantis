@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>𝔐𝔞𝔫𝔱𝔦𝔰</title>
+    <title>Mantis</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
@@ -127,6 +127,35 @@
             <p class="b-desc-copy">Site de apresentação. Sem checkout ou pagamentos reais.</p>
         </div>
     </footer>
+
+    <div class="pdetails" aria-hidden="true" hidden>
+        <button class="pdbackground" type="button" aria-label="Fechar detalhes do produto"></button>
+
+        <section class="pdcard" role="dialog" aria-modal="true" aria-labelledby="pd-title">
+            <button class="pdclose" type="button" aria-label="Fechar detalhes do produto">&times;</button>
+            <div class="pdimg">
+                <img class="pdimage" alt="">
+            </div>
+            <div class="pdinfo">
+                <h2 class="pdtitle" id="pd-title"></h2>
+                <div class="pdval">
+                    <span>Preço</span>
+                    <p></p>
+                </div>
+                <div class="pdtam">
+                    <span>Tamanho</span>
+                    <p></p>
+                </div>
+                <div class="pddesc">
+                    <span>Descrição</span>
+                    <p></p>
+                </div>
+                <button class="pdbutton" type="button">Comprar</button>
+            </div>
+        </section>
+    </div>
+
+
 
     <script type="module" src="functions.js"></script>
 </body>

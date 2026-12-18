@@ -192,7 +192,7 @@
         padding: 0 10px;
     }
 
-    #p-btn {
+    .product-details-trigger {
         min-height: 36px;
         padding: 9px 10px;
         font-size: 10px;
@@ -302,7 +302,7 @@
         padding: 0 8px;
     }
 
-    #p-btn {
+    .product-details-trigger {
         padding: 8px;
         font-size: 9px;
         letter-spacing: 0.08em;
@@ -445,6 +445,29 @@
     .prod-info {
         height: 18%;
         padding: 0 14px;
+    }
+
+    .pdetails {
+        padding: calc(var(--header-bottom, 0px) + 0.5rem) 0.5rem 0.5rem;
+    }
+
+    .pdcard {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-rows: minmax(0, 1fr) minmax(0, 0.9fr);
+        width: 96vw;
+    }
+
+    .pdimg {
+        padding: 1.5rem 1rem 0.5rem;
+    }
+
+    .pdinfo {
+        gap: 0.75rem;
+        padding: 1rem 1.25rem;
+    }
+
+    .pdtitle {
+        font-size: 1.8rem;
     }
 
     .c-arrow-over,
